@@ -1,4 +1,3 @@
-# MindGap-ML-Project
 <h1 align="center">MindGap</h1>
 
 <p align="center">
